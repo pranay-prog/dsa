@@ -1,6 +1,6 @@
 import java.util.HashMap;
 
-public class HashMapDemo {
+public class hashmapdemo {
     public static void main(String[] args) {
 
         // Create a HashMap

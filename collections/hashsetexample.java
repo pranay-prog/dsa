@@ -1,6 +1,6 @@
 import java.util.HashSet;
 
-public class HashSetExample {
+public class hashsetexample {
     public static void main(String[] args) {
 
         // Create a HashSet
